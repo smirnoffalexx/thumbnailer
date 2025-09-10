@@ -1,0 +1,11 @@
+services:
+  thumbnailer:
+    image: thumbnailer:latest
+    restart: always
+    ports:
+      - 50051:50051
+    environment:
+      - ENVIRONMENT=LOCAL
+      - GRPC_PORT=50051
+      - LOGGER_LEVEL=DEBUG
+    
