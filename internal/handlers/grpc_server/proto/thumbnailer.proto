@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+package grpc_thumbnailer;
+
+option go_package = "./grpc_thumbnailer";
+
+message ThumbnailRequest {
+  bytes content = 1;
+}
+
+message ThumbnailResponse {
+  bytes thumbnail = 1;
+}
+
+service ThumbnailService {
+  rpc GenerateThumbnail(ThumbnailRequest) returns (ThumbnailResponse);
+}
