@@ -24,6 +24,6 @@ RUN go mod download
 
 RUN go build -o ./thumbnailer
 
-# RUN chmod +x ./thumbnailer
+RUN chmod +x ./thumbnailer
 
 ENTRYPOINT ["./thumbnailer"]
