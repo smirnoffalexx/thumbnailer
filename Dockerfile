@@ -22,7 +22,7 @@ ENV PATH=$PATH:/usr/local/go/bin
 COPY . .
 RUN go mod download
 
-RUN go build -o ./main.go
+RUN go build -o ./thumbnailer
 
 # RUN chmod +x ./thumbnailer
 
